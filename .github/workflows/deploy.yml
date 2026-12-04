@@ -63,7 +63,7 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: op://github-actions/tysah2ocypwthyvnjhfotdjt6u/add more/CLOUDFLARE_ACCOUNT_ID
 
       - name: Run Alchemy deployment
-        uses: mynameistito/alchemy-deploy@b5565a63329935468f3f465c32998a4cb4668975 # v4.0.2
+        uses: mynameistito/alchemy-deploy@e5efe94438fa222f7cf4db976cebb33ae42efae4 # Alchemy beta.88
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ steps.op_production.outputs.CLOUDFLARE_ACCOUNT_ID || steps.op_preview.outputs.CLOUDFLARE_ACCOUNT_ID || steps.op_cleanup.outputs.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ steps.op_production.outputs.CLOUDFLARE_API_TOKEN || steps.op_preview.outputs.CLOUDFLARE_API_TOKEN || steps.op_cleanup.outputs.CLOUDFLARE_API_TOKEN }}
